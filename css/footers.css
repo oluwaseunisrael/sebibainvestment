@@ -1,0 +1,170 @@
+
+        .go-to-top {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #3b82f6;
+            color: #fff;
+            border: none;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease-in-out;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            z-index: 1000;
+        }
+
+        .go-to-top.show {
+            opacity: 1;
+            visibility: visible;
+            animation: rotate 1.5s linear infinite; /* Continuous rotation */
+        }
+
+        /* Keyframes for rotation */
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .go-to-top:hover {
+            background-color: #2563eb;
+        } /* 
+
+    Footer styling */
+        footer {
+            background-color: #fff;
+            padding: 40px 0;
+         
+            color: ;
+            border-top: 2px solid #eee;
+        }
+
+        .footer-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            padding: 0 6%;
+        }
+
+        .footer-section {
+            width: 23%;
+            margin-bottom: 30px;
+        }
+
+        .footer-section h3 {
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        .footer-section p,
+        .footer-section ul {
+            font-size: 1.1rem;
+            color: #000;
+            line-height: 1.6;
+        }
+
+        .footer-section ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+        }
+
+        .footer-section ul li a {
+            color:#3b82f6;
+            text-decoration: none;
+            margin-left: 10px;
+        }
+
+        .footer-section ul li a:hover {
+            text-decoration: underline;
+        }
+
+        /* Adding Font Awesome icons */
+        .footer-section ul li i {
+            font-size: 1.1rem;
+            color: #3b82f6;
+        }
+
+        /* Styling for popular posts */
+        .popular-posts ul li {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .popular-posts ul li img {
+            width: 50px;
+            height: 50px;
+            object-fit: cover;
+            margin-right: 15px;
+        }
+
+        /* Subscribe section */
+        .footer-section input[type="text"] {
+            padding: 10px;
+            width: 80%;
+            border: 1px solid #ccc;
+            margin-right: 10px;
+        }
+
+        .footer-section button {
+            padding: 10px;
+            background-color:   #3b82f6;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .footer-section button:hover {
+            background-color: #3b82f6;
+        }
+
+        /* Social media icons */
+        .social-media-icons a {
+            color: #000;
+            font-size: 1.5rem;
+            margin-right: 10px;
+            transition: color 0.3s;
+        }
+
+        .social-media-icons a:hover {
+            color: #3b82f6;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            font-size: 0.85rem;
+            color: #555;
+        }
+
+        /* Responsive styling */
+        @media (max-width: 768px) {
+            .footer-section {
+                width: 48%;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .footer-section {
+                width: 100%;
+                margin-bottom: 20px;
+            }
+        }

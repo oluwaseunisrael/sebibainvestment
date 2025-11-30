@@ -1,0 +1,146 @@
+[24-Jan-2025 19:33:07 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'sebilkir_sebiba.admin' doesn't exist in /home/sebilkir/public_html/admin/admin-table.php:6
+Stack trace:
+#0 /home/sebilkir/public_html/admin/admin-table.php(6): mysqli_query()
+#1 {main}
+  thrown in /home/sebilkir/public_html/admin/admin-table.php on line 6
+[24-Jan-2025 19:33:12 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'sebilkir_sebiba.admin' doesn't exist in /home/sebilkir/public_html/admin/admin-table.php:6
+Stack trace:
+#0 /home/sebilkir/public_html/admin/admin-table.php(6): mysqli_query()
+#1 {main}
+  thrown in /home/sebilkir/public_html/admin/admin-table.php on line 6
+[24-Jan-2025 19:33:47 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'sebilkir_sebiba.admin' doesn't exist in /home/sebilkir/public_html/admin/admin-table.php:6
+Stack trace:
+#0 /home/sebilkir/public_html/admin/admin-table.php(6): mysqli_query()
+#1 {main}
+  thrown in /home/sebilkir/public_html/admin/admin-table.php on line 6
+[24-Jan-2025 19:34:59 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'sebilkir_sebiba.admin' doesn't exist in /home/sebilkir/public_html/admin/admin-table.php:6
+Stack trace:
+#0 /home/sebilkir/public_html/admin/admin-table.php(6): mysqli_query()
+#1 {main}
+  thrown in /home/sebilkir/public_html/admin/admin-table.php on line 6
+[24-Jan-2025 19:35:02 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'sebilkir_sebiba.admin' doesn't exist in /home/sebilkir/public_html/admin/admin-table.php:6
+Stack trace:
+#0 /home/sebilkir/public_html/admin/admin-table.php(6): mysqli_query()
+#1 {main}
+  thrown in /home/sebilkir/public_html/admin/admin-table.php on line 6
+[24-Jan-2025 19:35:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'sebilkir_sebiba.admin' doesn't exist in /home/sebilkir/public_html/admin/admin-table.php:6
+Stack trace:
+#0 /home/sebilkir/public_html/admin/admin-table.php(6): mysqli_query()
+#1 {main}
+  thrown in /home/sebilkir/public_html/admin/admin-table.php on line 6
+[24-Jan-2025 19:40:06 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'sebilkir_sebiba.admin' doesn't exist in /home/sebilkir/public_html/admin/admin-table.php:6
+Stack trace:
+#0 /home/sebilkir/public_html/admin/admin-table.php(6): mysqli_query()
+#1 {main}
+  thrown in /home/sebilkir/public_html/admin/admin-table.php on line 6
+[24-Jan-2025 19:40:09 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'sebilkir_sebiba.admin' doesn't exist in /home/sebilkir/public_html/admin/admin-table.php:6
+Stack trace:
+#0 /home/sebilkir/public_html/admin/admin-table.php(6): mysqli_query()
+#1 {main}
+  thrown in /home/sebilkir/public_html/admin/admin-table.php on line 6
+[24-Jan-2025 19:40:11 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'sebilkir_sebiba.admin' doesn't exist in /home/sebilkir/public_html/admin/admin-table.php:6
+Stack trace:
+#0 /home/sebilkir/public_html/admin/admin-table.php(6): mysqli_query()
+#1 {main}
+  thrown in /home/sebilkir/public_html/admin/admin-table.php on line 6
+[24-Jan-2025 19:41:41 UTC] PHP Warning:  include(function.php): Failed to open stream: No such file or directory in /home/sebilkir/public_html/admin/logincode.php on line 4
+[24-Jan-2025 19:41:41 UTC] PHP Warning:  include(): Failed opening 'function.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/sebilkir/public_html/admin/logincode.php on line 4
+[27-Jan-2025 10:32:18 UTC] PHP Warning:  include(function.php): Failed to open stream: No such file or directory in /home/sebilkir/public_html/admin/logincode.php on line 4
+[27-Jan-2025 10:32:18 UTC] PHP Warning:  include(): Failed opening 'function.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/sebilkir/public_html/admin/logincode.php on line 4
+[28-Jan-2025 14:23:35 UTC] PHP Warning:  include(function.php): Failed to open stream: No such file or directory in /home/sebilkir/public_html/admin/logincode.php on line 4
+[28-Jan-2025 14:23:35 UTC] PHP Warning:  include(): Failed opening 'function.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/sebilkir/public_html/admin/logincode.php on line 4
+[29-Jan-2025 16:06:24 UTC] PHP Warning:  include(function.php): Failed to open stream: No such file or directory in /home/sebilkir/public_html/admin/logincode.php on line 4
+[29-Jan-2025 16:06:24 UTC] PHP Warning:  include(): Failed opening 'function.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/sebilkir/public_html/admin/logincode.php on line 4
+[29-Jan-2025 16:12:52 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/sebilkir/public_html/admin/include/header.php on line 2
+[29-Jan-2025 16:13:00 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/sebilkir/public_html/admin/include/header.php on line 2
+[29-Jan-2025 16:13:00 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/sebilkir/public_html/admin/include/header.php on line 2
+[29-Jan-2025 16:45:26 UTC] PHP Warning:  Undefined array key "features" in /home/sebilkir/public_html/admin/add_property.php on line 22
+[29-Jan-2025 16:45:26 UTC] PHP Fatal error:  Uncaught TypeError: implode(): Argument #1 ($array) must be of type array, string given in /home/sebilkir/public_html/admin/add_property.php:22
+Stack trace:
+#0 /home/sebilkir/public_html/admin/add_property.php(22): implode()
+#1 {main}
+  thrown in /home/sebilkir/public_html/admin/add_property.php on line 22
+[29-Jan-2025 16:45:44 UTC] PHP Warning:  Undefined array key "features" in /home/sebilkir/public_html/admin/add_property.php on line 22
+[29-Jan-2025 16:45:44 UTC] PHP Fatal error:  Uncaught TypeError: implode(): Argument #1 ($array) must be of type array, string given in /home/sebilkir/public_html/admin/add_property.php:22
+Stack trace:
+#0 /home/sebilkir/public_html/admin/add_property.php(22): implode()
+#1 {main}
+  thrown in /home/sebilkir/public_html/admin/add_property.php on line 22
+[29-Jan-2025 16:46:05 UTC] PHP Warning:  Undefined array key "features" in /home/sebilkir/public_html/admin/add_property.php on line 22
+[29-Jan-2025 16:46:05 UTC] PHP Fatal error:  Uncaught TypeError: implode(): Argument #1 ($array) must be of type array, string given in /home/sebilkir/public_html/admin/add_property.php:22
+Stack trace:
+#0 /home/sebilkir/public_html/admin/add_property.php(22): implode()
+#1 {main}
+  thrown in /home/sebilkir/public_html/admin/add_property.php on line 22
+[29-Jan-2025 16:51:03 UTC] PHP Warning:  Undefined array key "features" in /home/sebilkir/public_html/admin/add_property.php on line 24
+[29-Jan-2025 16:51:03 UTC] PHP Fatal error:  Uncaught TypeError: implode(): Argument #1 ($array) must be of type array, string given in /home/sebilkir/public_html/admin/add_property.php:24
+Stack trace:
+#0 /home/sebilkir/public_html/admin/add_property.php(24): implode()
+#1 {main}
+  thrown in /home/sebilkir/public_html/admin/add_property.php on line 24
+[29-Jan-2025 16:51:43 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ' , , '', , '', '', 'sebiba', '', '11', '', 'LAND.png', 'LAND.png','LAND.png',...' at line 2 in /home/sebilkir/public_html/admin/add_property.php:74
+Stack trace:
+#0 /home/sebilkir/public_html/admin/add_property.php(74): mysqli_query()
+#1 {main}
+  thrown in /home/sebilkir/public_html/admin/add_property.php on line 74
+[29-Jan-2025 17:48:30 UTC] PHP Warning:  include(function.php): Failed to open stream: No such file or directory in /home/sebilkir/public_html/admin/logincode.php on line 4
+[29-Jan-2025 17:48:30 UTC] PHP Warning:  include(): Failed opening 'function.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/sebilkir/public_html/admin/logincode.php on line 4
+[29-Jan-2025 22:34:03 UTC] PHP Warning:  include(function.php): Failed to open stream: No such file or directory in /home/sebilkir/public_html/admin/logincode.php on line 4
+[29-Jan-2025 22:34:03 UTC] PHP Warning:  include(): Failed opening 'function.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/sebilkir/public_html/admin/logincode.php on line 4
+[01-Feb-2025 15:49:15 UTC] PHP Warning:  include(function.php): Failed to open stream: No such file or directory in /home/sebilkir/public_html/admin/logincode.php on line 4
+[01-Feb-2025 15:49:15 UTC] PHP Warning:  include(): Failed opening 'function.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/sebilkir/public_html/admin/logincode.php on line 4
+[03-Feb-2025 03:16:27 UTC] PHP Warning:  include(function.php): Failed to open stream: No such file or directory in /home/sebilkir/public_html/admin/logincode.php on line 4
+[03-Feb-2025 03:16:27 UTC] PHP Warning:  include(): Failed opening 'function.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/sebilkir/public_html/admin/logincode.php on line 4
+[03-Feb-2025 09:24:57 UTC] PHP Warning:  include(function.php): Failed to open stream: No such file or directory in /home/sebilkir/public_html/admin/logincode.php on line 4
+[03-Feb-2025 09:24:57 UTC] PHP Warning:  include(): Failed opening 'function.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/sebilkir/public_html/admin/logincode.php on line 4
+[03-Feb-2025 09:25:53 UTC] PHP Warning:  include(function.php): Failed to open stream: No such file or directory in /home/sebilkir/public_html/admin/logincode.php on line 4
+[03-Feb-2025 09:25:53 UTC] PHP Warning:  include(): Failed opening 'function.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/sebilkir/public_html/admin/logincode.php on line 4
+[03-Feb-2025 09:54:04 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/sebilkir/public_html/admin/include/header.php on line 2
+[03-Feb-2025 17:51:11 UTC] PHP Warning:  include(function.php): Failed to open stream: No such file or directory in /home/sebilkir/public_html/admin/logincode.php on line 4
+[03-Feb-2025 17:51:11 UTC] PHP Warning:  include(): Failed opening 'function.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/sebilkir/public_html/admin/logincode.php on line 4
+[03-Feb-2025 17:51:38 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/sebilkir/public_html/admin/include/header.php on line 2
+[03-Feb-2025 18:02:43 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/sebilkir/public_html/admin/include/header.php on line 2
+[03-Feb-2025 18:04:37 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/sebilkir/public_html/admin/include/header.php on line 2
+[03-Feb-2025 18:11:20 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/sebilkir/public_html/admin/include/header.php on line 2
+[03-Feb-2025 18:19:37 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/sebilkir/public_html/admin/include/header.php on line 2
+[10-Feb-2025 10:06:45 UTC] PHP Warning:  include(function.php): Failed to open stream: No such file or directory in /home/sebilkir/public_html/admin/logincode.php on line 4
+[10-Feb-2025 10:06:45 UTC] PHP Warning:  include(): Failed opening 'function.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/sebilkir/public_html/admin/logincode.php on line 4
+[10-Feb-2025 12:33:48 UTC] PHP Warning:  include(function.php): Failed to open stream: No such file or directory in /home/sebilkir/public_html/admin/logincode.php on line 4
+[10-Feb-2025 12:33:48 UTC] PHP Warning:  include(): Failed opening 'function.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/sebilkir/public_html/admin/logincode.php on line 4
+[10-Feb-2025 13:34:15 UTC] PHP Warning:  include(function.php): Failed to open stream: No such file or directory in /home/sebilkir/public_html/admin/logincode.php on line 4
+[10-Feb-2025 13:34:15 UTC] PHP Warning:  include(): Failed opening 'function.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/sebilkir/public_html/admin/logincode.php on line 4
+[11-Feb-2025 05:06:48 UTC] PHP Warning:  include(function.php): Failed to open stream: No such file or directory in /home/sebilkir/public_html/admin/logincode.php on line 4
+[11-Feb-2025 05:06:48 UTC] PHP Warning:  include(): Failed opening 'function.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/sebilkir/public_html/admin/logincode.php on line 4
+[11-Feb-2025 05:06:55 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/sebilkir/public_html/admin/include/header.php on line 2
+[11-Feb-2025 05:07:13 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/sebilkir/public_html/admin/include/header.php on line 2
+[11-Feb-2025 05:07:51 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/sebilkir/public_html/admin/include/header.php on line 2
+[11-Feb-2025 05:08:08 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/sebilkir/public_html/admin/include/header.php on line 2
+[11-Feb-2025 05:08:55 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/sebilkir/public_html/admin/include/header.php on line 2
+[11-Feb-2025 05:44:02 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/sebilkir/public_html/admin/include/header.php on line 2
+[11-Feb-2025 05:44:11 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/sebilkir/public_html/admin/include/header.php on line 2
+[11-Feb-2025 08:50:58 UTC] PHP Warning:  include(function.php): Failed to open stream: No such file or directory in /home/sebilkir/public_html/admin/logincode.php on line 4
+[11-Feb-2025 08:50:58 UTC] PHP Warning:  include(): Failed opening 'function.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/sebilkir/public_html/admin/logincode.php on line 4
+[12-Feb-2025 07:44:35 UTC] PHP Warning:  include(function.php): Failed to open stream: No such file or directory in /home/sebilkir/public_html/admin/logincode.php on line 4
+[12-Feb-2025 07:44:35 UTC] PHP Warning:  include(): Failed opening 'function.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/sebilkir/public_html/admin/logincode.php on line 4
+[12-Feb-2025 07:45:21 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/sebilkir/public_html/admin/include/header.php on line 2
+[12-Feb-2025 07:45:50 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/sebilkir/public_html/admin/include/header.php on line 2
+[12-Feb-2025 07:46:15 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/sebilkir/public_html/admin/include/header.php on line 2
+[12-Feb-2025 07:46:28 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/sebilkir/public_html/admin/include/header.php on line 2
+[12-Feb-2025 07:48:49 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/sebilkir/public_html/admin/include/header.php on line 2
+[12-Feb-2025 07:48:59 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/sebilkir/public_html/admin/include/header.php on line 2
+[12-Feb-2025 07:49:44 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/sebilkir/public_html/admin/include/header.php on line 2
+[12-Feb-2025 07:49:47 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/sebilkir/public_html/admin/include/header.php on line 2
+[12-Feb-2025 07:50:06 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/sebilkir/public_html/admin/include/header.php on line 2
+[12-Feb-2025 07:50:59 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/sebilkir/public_html/admin/include/header.php on line 2
+[12-Feb-2025 07:51:03 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/sebilkir/public_html/admin/include/header.php on line 2
+[12-Feb-2025 07:51:04 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/sebilkir/public_html/admin/include/header.php on line 2
+[12-Feb-2025 07:51:16 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/sebilkir/public_html/admin/include/header.php on line 2
+[12-Feb-2025 07:58:53 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/sebilkir/public_html/admin/include/header.php on line 2
+[12-Feb-2025 08:02:20 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/sebilkir/public_html/admin/include/header.php on line 2
+[12-Feb-2025 08:38:21 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/sebilkir/public_html/admin/include/header.php on line 2
+[12-Feb-2025 08:38:43 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/sebilkir/public_html/admin/include/header.php on line 2
+[12-Feb-2025 09:07:57 UTC] PHP Warning:  include(function.php): Failed to open stream: No such file or directory in /home/sebilkir/public_html/admin/logincode.php on line 4
+[12-Feb-2025 09:07:57 UTC] PHP Warning:  include(): Failed opening 'function.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/sebilkir/public_html/admin/logincode.php on line 4
+[12-Feb-2025 09:44:55 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/sebilkir/public_html/admin/include/header.php on line 2
+[12-Feb-2025 11:32:26 UTC] PHP Warning:  include(function.php): Failed to open stream: No such file or directory in /home/sebilkir/public_html/admin/logincode.php on line 4
+[12-Feb-2025 11:32:26 UTC] PHP Warning:  include(): Failed opening 'function.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/sebilkir/public_html/admin/logincode.php on line 4

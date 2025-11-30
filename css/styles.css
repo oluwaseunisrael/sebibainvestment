@@ -1,0 +1,353 @@
+
+
+
+
+}
+.featured-property {
+    margin: 40px 6%;
+    margin-top: 80px;
+}
+
+.featured-property-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.featured-property-grid-box {
+    padding: 20px;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    position: relative;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    flex-direction: column;
+}
+
+.featured-property-grid-box::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5); /* Darkens the background */
+    z-index: 1; /* Ensures the overlay is below the text and icons */
+}
+
+.featured-property-grid-box h3 {
+    margin-bottom: 15px;
+    text-align: center; /* Centers the text */
+    z-index: 2; /* Ensures text is above the overlay */
+}
+
+.featured-property-grid-box-icon-divider {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    z-index: 2; /* Ensures icons are above the overlay */
+}
+
+.featured-property-grid-box-icon {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.featured-property-grid-box-icon i {
+    font-size: 18px;
+}
+
+@media screen and (max-width: 768px) {
+    .featured-property-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .featured-property-grid {
+        grid-template-columns: 1fr;
+    }
+}
+.featured-property-words {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.featured-property-words h2 {
+    margin: 0; /* Remove default margin for proper alignment */
+}
+
+.featured-property-words ul {
+    list-style-type: none; /* Remove default list styling */
+    margin: 0;
+    padding: 0;
+}
+
+.featured-property-words li {
+    margin: 0;
+}
+
+.featured-property-words a {
+    text-decoration: none; /* Remove underline */
+    color: #3b82f6; /* Customize link color */
+    font-size: 16px;
+}
+
+.featured-property-words a:hover {
+    color: #000; /* Hover effect */
+}
+
+/**what looking for**/
+.what-look-for {
+    margin: 40px 6%;
+    margin-top: 80px;
+    text-align: center;
+}
+
+.what-look-for h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #000;
+    text-align: left;
+}
+
+.what-look-for-box-divider {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.what-look-for-box {
+    background: #fff;
+    border: 1px solid #3b82f6;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.what-look-for-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+}
+
+.what-look-for-box i {
+    font-size: 30px;
+    color:#3b82f6;
+    background: #fff;
+    border: 2px solid #3b82f6;
+    border-radius: 50%;
+    padding: 10px;
+    margin-bottom: 15px;
+    display: inline-block;
+}
+
+.what-look-for-box h3 {
+    font-size: 20px;
+    margin: 10px 0;
+    color: #333;
+}
+
+.what-look-for-box p {
+    font-size: 14px;
+    color: #555;
+}
+
+.what-look-for button {
+    background: transparent;
+    color: #3b82f6;
+    border:1px solid #3b82f6;
+    padding: 10px 30px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.what-look-for button:hover {
+    background: #000;
+    color: white;
+    border:1px solid #000;
+}
+
+/* Media Queries */
+@media (max-width: 1200px) {
+    .what-look-for-box-divider {
+        grid-template-columns: repeat(3, 1fr); /* Reduce to 3 columns */
+    }
+}
+
+@media (max-width: 900px) {
+    .what-look-for-box-divider {
+        grid-template-columns: repeat(2, 1fr); /* Reduce to 2 columns */
+    }
+}
+
+@media (max-width: 600px) {
+    .what-look-for-box-divider {
+        grid-template-columns: 1fr; /* Stack boxes vertically */
+    }
+
+    .what-look-for h2 {
+        font-size: 24px; /* Adjust heading size */
+    }
+
+    .what-look-for-box {
+        padding: 15px; /* Reduce padding for smaller screens */
+    }
+
+    .what-look-for-box i {
+        font-size: 24px; /* Adjust icon size */
+        padding: 8px; /* Adjust icon padding */
+    }
+
+    .what-look-for-box h3 {
+        font-size: 18px; /* Adjust subheading size */
+    }
+
+    .what-look-for-box p {
+        font-size: 12px; /* Adjust paragraph text size */
+    }
+
+    .what-look-for button {
+        font-size: 14px; /* Adjust button text size */
+        padding: 8px 16px; /* Adjust button padding */
+    }
+}
+
+
+/* Additional styling for other sections */
+.major {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 6rem;
+}
+
+
+/** recent property**/
+    .container {
+            width: 100%;
+            
+
+            margin: 0 auto;
+
+            margin-top: 80px;
+            text-align: center;
+            
+        }
+        .container h2{
+            margin: 20px 6%;
+            text-align: left;
+        }
+        .properties-carousel {
+            margin: 10px 6%;
+            position: relative;
+            overflow: hidden;
+        }
+        .carousel-inner {
+            display: flex;
+           
+            transition: transform 0.5s linear;
+        }
+       .property-card {
+    flex: 0 0 25%;
+    box-sizing: border-box;
+    padding: 10px;
+    background: #ffffff;
+   
+    border: 1px solid #e0e0e0; /* Lighter border for a more subtle look */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* Softer, more pronounced shadow */
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out; /* Smooth hover effect */
+}
+
+
+/* Add a subtle border effect when the card is focused or hovered */
+.property-card:focus-within, .property-card:hover {
+    border-color:#3b82f6; /* Highlight border color */
+}
+
+        .property-card img {
+            width: 100%;
+            height: 180px;
+         
+           
+        }
+        .for-sale {
+            position: absolute;
+            background: #3b82f6;
+            color: white;
+            padding: 5px 12px;
+            font-size: 0.75rem;
+            top: 10px;
+            left: 10px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+        .property-details {
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+        .property-details h5 {
+            margin: 0 0 10px;
+            font-size: 1.1rem;
+            font-weight: bold;
+        }
+        .property-details p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: #555;
+        }
+        .property-info {
+            display: flex;
+            justify-content: space-between!important;
+            margin-top: 15px;
+            gap: 1rem;
+            font-size: 0.85rem;
+            color: #777;
+        }
+        /* Dot Indicators */
+        .dots {
+            position: absolute;
+            bottom: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 10px;
+        }
+        .dot {
+            width: 10px;
+            height: 10px;
+            background-color: #bbb;
+            border-radius: 50%;
+            transition: background-color 0.3s;
+        }
+        .dot.active {
+            background-color: #007bff;
+        }
+
+        /* Media Queries for responsiveness */
+        @media (max-width: 1200px) {
+            .property-card {
+                flex: 0 0 33.33%; /* Display 3 items at a time */
+            }
+        }
+        @media (max-width: 768px) {
+            .property-card {
+                flex: 0 0 50%; /* Display 2 items at a time */
+            }
+        }
+        @media (max-width: 480px) {
+            .property-card {
+                flex: 0 0 100%; /* Display 1 item at a time */
+            }
+        }

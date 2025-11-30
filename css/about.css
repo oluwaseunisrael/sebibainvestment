@@ -1,0 +1,224 @@
+/*about */
+.about-us {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            align-items: flex-start;
+            margin: 20px 6%;
+            margin-top: 80px!important;
+            gap: 20px;
+        }
+
+        .about-one h2 {
+            font-size:24px;
+            color: #333;
+        }
+
+        .about-one p {
+            font-size: 4rem;
+            color: #555;
+            font-weight: bold;
+        }
+
+        .mission p {
+            font-size: 1rem;
+            color: #444;
+            line-height: 1.8;
+        }
+
+        /* Media Query for Tablets (max-width: 1024px) */
+        @media (max-width: 1024px) {
+            .about-us {
+                grid-template-columns: 1fr;
+                margin: 60px 4%!important;
+                gap: 15px;
+            }
+
+            .about-one p {
+                font-size: 3rem;
+            }
+
+            .mission p {
+                font-size: 0.95rem;
+            }
+        }
+
+        /* Media Query for Mobile Devices (max-width: 768px) */
+        @media (max-width: 768px) {
+            .about-us {
+                grid-template-columns: 1fr;
+                margin: 60px 4%!important;
+                gap: 10px;
+            }
+
+            .about-one h2 {
+                font-size: 20px;
+            }
+
+            .about-one p {
+                font-size: 2.5rem;
+            }
+
+            .mission p {
+                font-size: 0.9rem;
+            }
+        }
+
+        /* Media Query for Small Mobile Devices (max-width: 480px) */
+        @media (max-width: 480px) {
+            .about-us {
+                margin: 60px 4%!important;
+            }
+.about-one h2 {
+                font-size: 20px;
+            }
+
+            .about-one p {
+                font-size: 2rem;
+            }
+
+            .mission p {
+                font-size: 0.85rem;
+                line-height: 1.6;
+            }
+        }
+ 
+
+
+
+.main-about-one, .main-about-ones {
+    display: flex;
+    gap: 2rem;
+    margin: 60px 6%;
+}
+
+.img {
+    flex: 1;
+    width: 100%;
+}
+
+.img img {
+    width: 100%;
+    border-radius: 8px;
+  
+}
+
+.content {
+    flex: 1;
+    padding: 20px;
+    background-color: #fff;
+    
+}
+
+.content h2 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.content p {
+    font-size: 16px;
+    color: #555;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .main-about-one {
+        flex-direction: column;
+        margin: 30px 5%;
+    }
+    .main-about-ones {
+        flex-direction: column-reverse;
+        margin: 30px 5%;
+    }
+
+    .content h2 {
+        font-size: 22px;
+    }
+
+    .content p {
+        font-size: 14px;
+    }
+
+    .img img {
+        height: auto;
+        max-width: 100%;
+    }
+}
+/* Mission and Vision Section */
+.mision-vison {
+    display: flex;
+    gap: 2rem;
+    padding: 0px 6%;
+    margin-bottom: 40px;
+    border-radius: 8px;
+    
+}
+
+.mision-vison > div {
+    flex: 1;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.mision-vison h2 {
+    font-size: 24px;
+    color: #2c3e50;
+    margin-bottom: 15px;
+    text-align: center;
+    border-bottom: 2px solid  #3b82f6;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.mision-vison p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #555;
+    text-align: justify;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .mision-vison {
+        flex-direction: column;
+    }
+
+    .mision-vison h2 {
+        font-size: 22px;
+    }
+
+    .mision-vison p {
+        font-size: 14px;
+    }
+}
+/* About Us Section */
+.about-section {
+    background-color: #3b82f6; /* Background color */
+    color: #fff; /* Text color for contrast */
+    text-align: center; /* Center-align the text */
+    padding: 150px 20px; /* Padding for spacing */
+    
+     /* Subtle shadow effect */
+}
+
+.about-section h1 {
+    font-size: 40px; /* Large font size for heading */
+    margin: 0; /* Remove default margin */
+    font-weight: bold; /* Make the text bold */
+    text-transform: uppercase; /* Uppercase text for emphasis */
+    letter-spacing: 2px; /* Add spacing between letters */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .about-section h1 {
+        font-size: 28px; /* Smaller font size for mobile */
+    }
+
+    .about-section {
+        padding: 50px 15px; /* Adjust padding for smaller screens */
+    }
+}
+

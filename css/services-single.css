@@ -1,0 +1,72 @@
+  /* Your CSS styles here */
+            .service-detail {
+                display: flex;
+                flex-direction: column;
+                margin: 60px 6%;
+            }
+            .img-service img {
+                width: 100%;
+            }
+            .content-service-detail {
+                margin: 20px 0;
+            }
+            .apply-now-btn {
+                display: inline-block;
+                padding: 12px 20px;
+                background-color: #3b82f6;
+                color: white;
+                font-size: 18px;
+                text-decoration: none;
+                border-radius: 5px;
+                margin-top: 20px;
+                text-align: center;
+            }
+            .apply-now-btn:hover {
+                background-color:  #3b82f6;
+            }
+            .faq-container {
+                
+                margin: 60px 6%;
+                background: #fff;
+                border-radius: 10px;
+                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+            }
+            .faq-title {
+                text-align: center;
+                font-size: 24px;
+                margin-bottom: 20px;
+            }
+            .accordion-item {
+                border-bottom: 1px solid #ddd;
+            }
+            .accordion-header {
+                cursor: pointer;
+                padding: 15px;
+                
+                font-size: 18px;
+                font-weight: bold;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+            .accordion-header:hover {
+                background-color: #e7e7e7;
+            }
+            .accordion-header:after {
+                content: '+';
+                font-size: 18px;
+            }
+            .accordion-header.active:after {
+                content: '-';
+            }
+            .accordion-content {
+                max-height: 0;
+                overflow: hidden;
+                transition: max-height 0.3s ease;
+                padding: 0 15px;
+                font-size: 16px;
+                color: #333;
+            }
+            .accordion-content p {
+                margin: 15px 0;
+            }

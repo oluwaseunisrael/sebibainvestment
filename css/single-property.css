@@ -1,0 +1,463 @@
+     * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', Arial, sans-serif;
+        }
+
+        .single-property {
+            display: flex;
+            justify-content: space-between;
+            margin: 60px 8%;
+            gap: 2rem;
+            align-items: flex-start;
+        }
+        
+        .single-property-one {
+            width: 70%;
+        }
+
+        .single-property-one-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+.single-property-one-content-one h1{
+	font-size: 30px;
+	font-weight: 400;
+
+}
+        .image-divider {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            
+            margin-top: -25px;
+        }
+
+        .image-divider img {
+            width: 100%;
+            height: 100px;
+            object-fit: cover;
+            cursor: pointer;
+        }
+        #Description p{
+        	font-weight: 200;
+        	color: #555;
+        	margin-top: 20px;
+        	font-size: 14px;
+        	line-height: 2;
+        }
+
+        .clasic ul {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+            color: #555;
+            font-size: 16px;
+            margin: 20px 0;
+            cursor: pointer;
+        }
+.clasic ul li{
+	font-size: 14px;
+}
+        .clasic ul li.active {
+            color: #3b82f6;
+        }
+
+        .property-content > div {
+            display: none;
+        }
+
+        .property-content > div.active {
+            display: block;
+        }
+        .property-content h2{
+        	font-weight: 400;
+        }
+       #detail ul{
+       	display: grid;
+       	grid-template-columns: repeat(3, 1fr);
+       	gap: 2rem;
+       	color: #555;
+       	font-size: 14px;
+       	list-style: none;
+       	align-items: flex-start;
+       	margin-top: 40px;
+       }
+       #detail li span{
+       	font-weight: 600;
+       }
+        .imageclass {
+            width: 100%;
+            max-height: 550px;
+            object-fit: cover;
+            margin-bottom: 20px;
+        }
+        	table {
+			width: 100%;
+			border-collapse: collapse;
+			margin: 20px auto;
+			background-color: #fff;
+			
+		}
+
+		th, td {
+			padding: 15px;
+			text-align: center;
+			border: 1px solid #ddd;
+		}
+
+		th {
+			
+			color: #000;
+			font-size: 14px;
+		}
+
+		td {
+			font-size: 14px;
+		}
+
+		tr:nth-child(even) {
+			background-color: #f9f9f9;
+		}
+
+		tr:hover {
+			background-color: #f1f1f1;
+		}
+
+		/* Responsive Design */
+		@media (max-width: 768px) {
+			table {
+				width: 100%;
+			}
+
+			th, td {
+				padding: 10px;
+				font-size: 14px;
+			}
+		}
+			#floor .image-container {
+			width: 100%;
+			
+			
+		}
+
+		.image-container img {
+			width: 100%; /* Ensures the image fits the container */
+			
+		}
+		.containerss{
+			margin-top: 50px;
+		}
+.containerss h1{
+	font-size: 30px;
+	font-weight: 400;
+}
+		.containers {
+			width: 100%;
+			margin: 10px auto;
+			display: grid;
+			grid-template-columns: repeat(3, 1fr);
+			gap: 1.5rem;
+		}
+
+		.feature-box {
+			background-color: #fff;
+			border: 1px solid #ddd;
+			border-radius: 10px;
+			padding: 15px;
+			text-align: left;
+		}
+
+		.feature-box:hover {
+			transform: translateY(-5px);
+			box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+		}
+
+		.feature-box i {
+			font-size: 24px;
+			color: #3b82f6; /* Optional: Add an icon color */
+			margin-bottom: 10px;
+		}
+
+		.feature-box span {
+			display: block;
+			font-size: 16px;
+			font-weight: bold;
+			margin-top: 5px;
+		}
+
+		/* Responsive Design */
+		@media (max-width: 768px) {
+			.container {
+				grid-template-columns: repeat(2, 1fr);
+			}
+		}
+
+		@media (max-width: 480px) {
+			.container {
+				grid-template-columns: 1fr;
+			}
+		}
+		.containeer {
+			width: 100%
+			margin: 30px auto;
+			background: #fff;
+			padding: 20px;
+			
+		}
+
+		h2 {
+			margin-bottom: 20px;
+			font-size: 24px;
+			color: #495057;
+		}
+
+		/* Comments List */
+		.comment {
+			margin-bottom: 20px;
+			border-bottom: 1px solid #e9ecef;
+			padding-bottom: 15px;
+		}
+
+		.comment:last-child {
+			border-bottom: none;
+		}
+
+		.comment-user {
+			font-weight: bold;
+			font-size: 16px;
+			color: #007bff;
+		}
+
+		.comment-time {
+			font-size: 12px;
+			color: #868e96;
+			margin-left: 10px;
+		}
+
+		.comment-text {
+			margin-top: 10px;
+			font-size: 14px;
+			line-height: 1.5;
+			color: #495057;
+		}
+
+		.reply-link {
+			display: inline-block;
+			margin-top: 10px;
+			font-size: 12px;
+			color: #007bff;
+			text-decoration: none;
+			cursor: pointer;
+		}
+
+		.reply-link:hover {
+			text-decoration: underline;
+		}
+
+		/* Comment Form */
+		.comment-form {
+			margin-top: 30px;
+		}
+
+		.comment-form label {
+			font-size: 14px;
+			color: #495057;
+			margin-bottom: 5px;
+			display: block;
+		}
+
+		.comment-form input, 
+		.comment-form textarea {
+			width: 100%;
+			padding: 10px;
+			margin-bottom: 15px;
+			border: 1px solid #ced4da;
+			border-radius: 5px;
+			font-size: 14px;
+		}
+
+		.comment-form textarea {
+			resize: vertical;
+			height: 100px;
+		}
+
+		.comment-form button {
+			background-color: #007bff;
+			color: #fff;
+			padding: 10px 15px;
+			border: none;
+			border-radius: 5px;
+			font-size: 14px;
+			cursor: pointer;
+		}
+
+		.comment-form button:hover {
+			background-color: #0056b3;
+		}
+.single-property-two{
+	width: 30%;
+	margin-top: 70px;
+}
+		.containeers {
+			width: 100%
+			margin: 30px auto;
+			background: #fff;
+			padding: 20px;
+			box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+			border-radius: 10px;
+		}
+
+		h2 {
+			font-size: 24px;
+			color: #555;
+			margin-bottom: 20px;
+		}
+
+		.category-list {
+			list-style-type: none;
+			padding: 0;
+			margin: 0;
+		}
+
+		.category-item {
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+			padding: 10px 15px;
+			border-bottom: 1px solid #e0e0e0;
+			font-size: 16px;
+			color: #555;
+		}
+
+		.category-item:last-child {
+			border-bottom: none;
+		}
+
+		.category-item span {
+			font-weight: bold;
+			color: #333;
+		}
+
+		.category-item:hover {
+			background-color: #f1f1f1;
+			cursor: pointer;
+		}
+
+		        .containeeer {
+            width: 90%;
+            max-width: 1200px;
+            margin: 30px auto;
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            font-size: 24px;
+            color: #555;
+            margin-bottom: 20px;
+        }
+
+        /* Redesigned Social Media Section */
+        .social-media {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            justify-items: center;
+        }
+
+        .social-media a {
+            width: 50px;
+            height: 50px;
+            background-color: #ddd;
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 20px;
+            border-radius: 50%;
+            transition: transform 0.3s, background-color 0.3s;
+        }
+
+        .social-media a.facebook { background-color: #3b5998; }
+        .social-media a.twitter { background-color: #1da1f2; }
+        .social-media a.instagram { background-color: #e1306c; }
+        .social-media a.linkedin { background-color: #0077b5; }
+
+        .social-media a:hover {
+            transform: scale(1.1);
+        }
+
+        /* Redesigned Mortgage Calculator */
+        .mortgage-calculator {
+            background: #fff;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .mortgage-calculator form {
+            display: grid;
+            gap: 15px;
+        }
+
+        .mortgage-calculator label {
+            color: #555;
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+
+        .mortgage-calculator input {
+            padding: 10px;
+            font-size: 14px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            width: 100%;
+        }
+
+        .mortgage-calculator input[type="submit"] {
+            background: #007bff;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            border: none;
+            transition: background 0.3s;
+        }
+
+        .mortgage-calculator input[type="submit"]:hover {
+            background: #0056b3;
+        }
+
+        @media(max-width:867px){
+        	.clasic ul {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+           gap: ;
+        }
+        	  .single-property {
+            display: flex;
+            flex-direction: column;
+            margin: 60px 4%;
+           
+        }
+        .single-property-one{
+        	width: 100%;
+        }
+         .single-property-two{
+        	width: 100%;
+        }
+        .containers {
+			width: 100%;
+			margin: 10px auto;
+			display: grid;
+			grid-template-columns: repeat(2, 1fr);
+			gap: 1.5rem;
+		}
+
+        }

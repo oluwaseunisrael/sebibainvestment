@@ -1,0 +1,340 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+     font-family: 'Poppins', Arial, sans-serif; /* Primary: Poppins, Fallback: Arial, sans-serif */
+}/* Logo Header Styles  begin with ul*/
+.logo-header {
+   
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 6%;
+    background-color: #fff; /* Background for the header */
+    padding: 10px 20px; /* Padding for the header */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow for the header */
+    border-radius: 8px; /* Rounded corners for the header */
+}
+
+/* Logo Image and Text */
+.logo-header-img {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-header-img img {
+    width: 40px; /* Adjust logo size */
+    height: auto;
+}
+
+.logo-header-img h1 {
+    font-size: 24px;
+    color: #333;
+    font-weight: bold;
+}
+
+/* Navigation Menu Styles */
+.logo-header-menu ul {
+    display: flex;
+    gap: 1.5em;
+    list-style: none;
+}
+
+.logo-header-menu li {
+    position: relative;
+}
+
+.logo-header-menu a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.logo-header-menu a:hover {
+    color:  #3b82f6; /* Change color on hover */
+}
+.hamburger-icon, .cancel-icon {
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+#menu-list {
+    display: flex;
+    list-style: none;
+}
+
+#menu-list li {
+    margin-right: 20px;
+}
+
+/* Sublist (Dropdown) Styles */
+.sublist {
+    display: none!important; /* Initially hidden */
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #fff;
+    padding: 10px 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    min-width: 160px; /* Set a minimum width for dropdown */
+    z-index: 1;
+}
+
+.sublist li {
+    padding: 8px 20px;
+    text-align: left;
+}
+
+.sublist li a {
+    color: #333;
+    padding: 5px 0;
+    display: block;
+    transition: color 0.3s ease;
+}
+
+.sublist li a:hover {
+    color: #3b82f6; /* Change color on hover */
+}
+
+/* Show the dropdown menu when hovering over the parent menu item */
+.logo-header-menu li:hover .sublist {
+    display: block!important;
+}
+
+/* Hamburger Icon Styles */
+.hamburger-icon {
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+    color: #333;
+}
+
+/* Mobile Menu */
+@media (max-width: 768px) {
+    /* Show the menu when hamburger is clicked */
+.logo-header {
+   
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 2%!important;
+    background-color: #fff; /* Background for the header */
+    padding: 10px 20px; /* Padding for the header */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow for the header */
+    border-radius: 8px; /* Rounded corners for the header */
+}
+
+
+    .logo-header {
+        flex-direction: column;
+        align-items: flex-start;
+        margin: 10px;
+    }
+
+    
+    /* Show the hamburger icon on mobile */
+    .hamburger-icon {
+        display: block;
+    }
+
+
+}
+/* For mobile screens, hide the menu and show the hamburger icon */
+@media (max-width: 768px) {
+    #menu-list {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 65px;
+        right: 0;
+        height: 50%;
+        z-index: 200!important;
+        background-color: #fff;
+        box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+        width: 100%;
+        transition: .5s ease;
+
+    }
+
+    #menu-list li {
+        padding: 5px 0px;
+        text-align: center;
+    }
+
+    .hamburger-icon {
+        display: block;
+    }
+
+    .cancel-icon {
+        display:none;
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        font-size: 40px;
+    }
+
+    #menu-list.active {
+        display: flex;
+    }
+}
+
+/* When menu is active, hide the hamburger icon and show the cancel icon */
+#menu-list.active .hamburger-icon {
+    display: none;
+}
+
+#menu-list.active .cancel-icon {
+    display: block;
+}
+
+
+/* General Styling */
+.sublist {
+    display: none; /* Initially hidden */
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.sublist li {
+    padding: 8px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+}
+
+.sublist li a {
+    text-decoration: none;
+    color: #333;
+    display: block;
+}
+
+/* Media Query for Smaller Screens */
+@media (max-width: 768px) {
+    .sublist {
+        display: none; /* Ensure hidden by default */
+    }
+
+    .sublist.show {
+        display: block; /* Show when toggled */
+    }
+}
+
+.whatsapp-chat-btn {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            background-color: #25D366;
+            padding: 15px;
+            border-radius: 50%;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            z-index: 1000;
+            transition: transform 0.3s ease;
+        }
+
+        /* Button hover effect */
+        .whatsapp-chat-btn:hover {
+            transform: scale(1.1);
+        }
+
+        /* WhatsApp Icon Styling */
+        .whatsapp-chat-btn i {
+            font-size: 35px;
+            color: white;
+        }
+
+        /* Popup/Chat Window effect */
+        .whatsapp-chat-btn.show {
+            display: flex;
+        }
+
+        /* Optional: You can change to make the button appear after scroll */
+        .whatsapp-chat-btn.hide {
+            display: none;
+        }
+  
+        .go-to-top {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #3b82f6;
+            color: #fff;
+            border: none;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease-in-out;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            z-index: 1000;
+        }
+
+        .go-to-top.show {
+            opacity: 1;
+            visibility: visible;
+            animation: rotate 1.5s linear infinite; /* Continuous rotation */
+        }
+
+        /* Keyframes for rotation */
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .go-to-top:hover {
+            background-color: #2563eb;
+        }
+.whatsapp-chat-btn {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            background-color: #25D366;
+            padding: 15px;
+            border-radius: 50%;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            z-index: 1000;
+            transition: transform 0.3s ease;
+        }
+
+        /* Button hover effect */
+        .whatsapp-chat-btn:hover {
+            transform: scale(1.1);
+        }
+
+        /* WhatsApp Icon Styling */
+        .whatsapp-chat-btn i {
+            font-size: 35px!important;
+            color: white!important;
+        }
+
+        /* Popup/Chat Window effect */
+        .whatsapp-chat-btn.show {
+            display: flex;
+        }
+
+        /* Optional: You can change to make the button appear after scroll */
+        .whatsapp-chat-btn.hide {
+            display: none;
+        }
+  

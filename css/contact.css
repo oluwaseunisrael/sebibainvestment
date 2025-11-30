@@ -1,0 +1,184 @@
+    /* Reset default margins and paddings */
+      
+
+        .main {
+            display: flex;
+            justify-content: center;
+            padding: 50px 0;
+        }
+
+        .contact-container {
+            display: flex;
+            margin: 0px 6%;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        /* Contact Information Section */
+        .contact-info {
+            width: 40%;
+            padding: 40px;
+            background-color: #f9f9f9;
+        }
+
+        .contact-info h4 {
+            font-size: 18px;
+            color: #333;
+            margin-bottom: 5px;
+        }
+
+        .contact-info p {
+            font-size: 16px;
+            color: #555;
+        }
+
+        .icon {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .icon i {
+            font-size: 30px;
+            color: #28a745;
+            margin-right: 20px;
+        }
+
+        .contact-form {
+            width: 60%;
+            padding: 40px;
+            background-color: #fff;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        .contact-form textarea {
+            resize: vertical;
+        }
+
+        .contact-form button {
+            width: 100%;
+            padding: 14px;
+            background-color:#3b82f6;
+            color: #fff;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .contact-form button:hover {
+            background-color: #3b82f6;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .contact-container {
+                flex-direction: column;
+            }
+
+            .contact-info {
+                width: 100%;
+                padding: 20px;
+                background-color: #f9f9f9;
+            }
+
+            .contact-form {
+                width: 100%;
+                padding: 20px;
+            }
+        }
+        .faq-container {
+            margin: 60px 6%;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+        }
+        .faq-title {
+            text-align:left;
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+        .accordion-item {
+            border-bottom: 1px solid #ddd;
+        }
+        .accordion-header {
+            cursor: pointer;
+            padding: 15px;
+            
+            font-size: 18px;
+            font-weight: bold;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .accordion-header:hover {
+            background-color: #e7e7e7;
+        }
+        .accordion-header:after {
+            content: '+';
+            font-size: 18px;
+        }
+        .accordion-header.active:after {
+            content: '-';
+        }
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+            padding: 0 15px;
+            font-size: 16px;
+            color: #333;
+        }
+        .accordion-content p {
+            margin: 15px 0;
+        }
+
+.service-head-box {
+    display: flex;
+    height: 200px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.01);
+    object-fit: cover;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+/* About Us Section */
+.about-section {
+    background-color: #3b82f6; /* Background color */
+    color: #fff; /* Text color for contrast */
+    text-align: center; /* Center-align the text */
+    padding: 150px 20px; /* Padding for spacing */
+    
+     /* Subtle shadow effect */
+}
+
+.about-section h1 {
+    font-size: 40px; /* Large font size for heading */
+    margin: 0; /* Remove default margin */
+    font-weight: bold; /* Make the text bold */
+    text-transform: uppercase; /* Uppercase text for emphasis */
+    letter-spacing: 2px; /* Add spacing between letters */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .about-section h1 {
+        font-size: 28px; /* Smaller font size for mobile */
+    }
+
+    .about-section {
+        padding: 50px 15px; /* Adjust padding for smaller screens */
+    }
+}
